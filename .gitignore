@@ -1,0 +1,21 @@
+node_modules/
+npm-debug.log*
+*.log
+
+# Local output from `ab.mjs shot`, probes, and experiments
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png
+!examples/**/*.png
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Bridge runtime
+.bridge-token

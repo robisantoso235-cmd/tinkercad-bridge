@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<logicly xmlns="http://ns.logic.ly/1.6">
+  <object type="switch@logic.ly" uid="a1111111-1111-4111-8111-111111111111"
+          x="80" y="120" rotation="0" outputs="false"/>
+  <object type="switch@logic.ly" uid="b2222222-2222-4222-8222-222222222222"
+          x="80" y="260" rotation="0" outputs="false"/>
+
+  <object type="xor@logic.ly" uid="c3333333-3333-4333-8333-333333333333"
+          x="320" y="140" rotation="0" inputs="2"/>
+  <object type="and@logic.ly" uid="d4444444-4444-4444-8444-444444444444"
+          x="320" y="280" rotation="0" inputs="2"/>
+
+  <object type="light_bulb@logic.ly" uid="e5555555-5555-4555-8555-555555555555"
+          x="560" y="140" rotation="0"/>
+  <object type="light_bulb@logic.ly" uid="f6666666-6666-4666-8666-666666666666"
+          x="560" y="280" rotation="0"/>
+
+  <connection outputUID="a1111111-1111-4111-8111-111111111111" outputIndex="0"
+              inputUID="c3333333-3333-4333-8333-333333333333" inputIndex="0"/>
+  <connection outputUID="b2222222-2222-4222-8222-222222222222" outputIndex="0"
+              inputUID="c3333333-3333-4333-8333-333333333333" inputIndex="1"/>
+  <connection outputUID="a1111111-1111-4111-8111-111111111111" outputIndex="0"
+              inputUID="d4444444-4444-4444-8444-444444444444" inputIndex="0"/>
+  <connection outputUID="b2222222-2222-4222-8222-222222222222" outputIndex="0"
+              inputUID="d4444444-4444-4444-8444-444444444444" inputIndex="1"/>
+  <connection outputUID="c3333333-3333-4333-8333-333333333333" outputIndex="0"
+              inputUID="e5555555-5555-4555-8555-555555555555" inputIndex="0"/>
+  <connection outputUID="d4444444-4444-4444-8444-444444444444" outputIndex="0"
+              inputUID="f6666666-6666-4666-8666-666666666666" inputIndex="0"/>
+
+  <setting name="defaultFloatSignal" value="null"/>
+  <setting name="strictMode" value="true"/>
+</logicly>

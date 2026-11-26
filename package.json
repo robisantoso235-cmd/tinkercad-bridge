@@ -1,0 +1,37 @@
+{
+  "name": "browser-bridge",
+  "version": "1.6.0",
+  "description": "Local bridge that lets an AI agent drive your own Chrome through a small extension (CDP) — Tinkercad, Logicly, Canva, or any site you allow.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Robi Mulia Santoso",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/robisantoso235-cmd/tinkercad-bridge.git"
+  },
+  "homepage": "https://github.com/robisantoso235-cmd/tinkercad-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/robisantoso235-cmd/tinkercad-bridge/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "cdp",
+    "browser-automation",
+    "tinkercad",
+    "logicly",
+    "ai-agent"
+  ],
+  "bin": {
+    "ab": "./ab.mjs"
+  },
+  "scripts": {
+    "start": "node bridge-server.mjs",
+    "ping": "node ab.mjs ping",
+    "tabs": "node ab.mjs tabs",
+    "doctor": "node ab.mjs doctor",
+    "test": "node --check bridge-server.mjs && node --check ab.mjs && node --check canva-cli.mjs && node --check extension/background.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

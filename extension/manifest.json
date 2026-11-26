@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Browser Bridge",
+  "version": "1.6.0",
+  "description": "Local bridge that lets a local AI agent drive Tinkercad, Logicly, Canva, and other sites in this browser through CDP.",
+  "minimum_chrome_version": "116",
+  "permissions": ["debugger", "tabs", "activeTab", "scripting", "alarms", "storage"],
+  "host_permissions": [
+    "https://www.tinkercad.com/*",
+    "https://logic.ly/*",
+    "https://www.logic.ly/*",
+    "https://www.canva.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Browser Bridge"
+  }
+}
